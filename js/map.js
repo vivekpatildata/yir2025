@@ -599,31 +599,36 @@
            animateFile: 'animatechapter7'
        },
        
-       // === AUGUST: NAVAL EXERCISE ===
+       // === AUGUST: ZHU HAI YUN ===
        august: {
            id: 'august',
            month: '08',
-           title: 'China-Russia Naval Exercise',
-           subtitle: 'Military Vessel Detections',
-           region: 'Pacific / Sea of Japan',
-           dateRange: { start: 'AUG 03, 2025', end: 'AUG 15, 2025' },
+           title: 'ZHU HAI YUN',
+           subtitle: 'Autonomous Drone Mothership Transit',
+           region: 'South China Sea / Spratly Islands',
+           dateRange: { start: 'JUL 29, 2025', end: 'AUG 16, 2025' },
            camera: {
-               center: [135, 40],  // Sea of Japan area
-               zoom: 5,
-               pitch: 35,
+               center: [114.5, 9.8],  // Spratly Islands area
+               zoom: 6.5,
+               pitch: 30,
                bearing: 0,
                duration: 2500
            },
            scrollType: 'vertical',
-           layers: ['august-naval-tracks', 'august-exercise-zone'],
+           layers: [],
            legend: [
-               { type: 'line', color: '#ff6b35', label: 'Naval Vessels' },
-               { type: 'area', color: 'rgba(157, 78, 221, 0.3)', label: 'Exercise Zone' }
+               { type: 'line', color: '#00ff88', label: 'ZHU HAI YUN AIS Track' },
+               { type: 'svg', icon: 'lightdetection.svg', label: 'Theia Detection' }
            ],
-           vessels: [
-               { name: 'Naval Assets', color: '#ff6b35', status: 'Exercise' }
-           ],
-           dataFile: 'data/chapter8-august.geojson',
+           vesselInfo: {
+               vessel1: {
+                   name: 'ZHU HAI YUN',
+                   imo: '9947055',
+                   cargo: 'AUTONOMOUS DRONES',
+                   operation: 'REEF SURVEY'
+               }
+           },
+           dataFile: 'data/chapter8-zhuhaiyun.geojson',
            animateFile: 'animatechapter8'
        },
        

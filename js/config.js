@@ -208,9 +208,9 @@
            description: 'MATROS SHEVCHENKO Crimea-Egypt dark transit'
        },
        august: {
-           start: 'AUG 03, 2025',
-           end: 'AUG 15, 2025',
-           description: 'China-Russia naval exercise'
+           start: 'JUL 29, 2025',
+           end: 'AUG 16, 2025',
+           description: 'ZHU HAI YUN drone mothership Spratly Islands transit'
        },
        september: {
            start: 'AUG 29, 2025',

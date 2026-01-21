@@ -1,0 +1,118 @@
+{
+  "type": "FeatureCollection",
+  "metadata": {
+    "chapter": 12,
+    "month": "december",
+    "vessel": "SKIPPER",
+    "story": "Venezuelan Oil Spoofing, STS Transfer & US Seizure",
+    "region": "Caribbean Sea",
+    "dateRange": {
+      "start": "2025-11-14",
+      "end": "2025-12-11"
+    },
+    "theiaHelp": "Tracked vessel from Venezuelan loading through STS transfer to US seizure"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "id": "skipper-real-track",
+      "properties": {
+        "type": "dark-track",
+        "vessel": "SKIPPER",
+        "status": "actual",
+        "color": "#00ff88"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-64.5, 10.5],
+          [-66.0, 11.5],
+          [-68.0, 12.0],
+          [-70.0, 13.0],
+          [-72.0, 14.5],
+          [-75.0, 16.0],
+          [-78.0, 18.0],
+          [-80.0, 20.0]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "skipper-spoofed-track",
+      "properties": {
+        "type": "spoofed-track",
+        "vessel": "SKIPPER",
+        "status": "spoofed",
+        "color": "#9d4edd"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-62.0, 12.0],
+          [-61.5, 12.2],
+          [-61.0, 12.5]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "venezuela-loading",
+      "properties": {
+        "type": "zone",
+        "name": "Venezuelan Loading Terminal",
+        "zoneType": "sanctioned-origin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-64.5, 10.5]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sts-transfer-point",
+      "properties": {
+        "type": "incident",
+        "name": "Ship-to-Ship Transfer",
+        "timestamp": "2025-11-28T16:00:00Z",
+        "description": "Oil transfer to receiving vessel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-72.0, 14.5]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "sts-zone",
+      "properties": {
+        "type": "zone",
+        "name": "STS Transfer Zone",
+        "zoneType": "sts-area"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-74.0, 13.0],
+          [-70.0, 13.0],
+          [-70.0, 16.0],
+          [-74.0, 16.0],
+          [-74.0, 13.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "us-seizure-point",
+      "properties": {
+        "type": "incident",
+        "name": "US Seizure Location",
+        "timestamp": "2025-12-11T08:30:00Z",
+        "description": "Vessel seized by US authorities"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [-80.0, 20.0]
+      }
+    }
+  ]
+}
